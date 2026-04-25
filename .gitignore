@@ -1,0 +1,19 @@
+# Gradle
+.gradle
+build/
+.gradle-home
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Docker
+postgres_data/
+
+# OS
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
